@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Skill runtime artifacts (output of running a skill, not the skill itself)
+*.zip
+output/
+converted/
+*.log
+
+# OS
+.DS_Store

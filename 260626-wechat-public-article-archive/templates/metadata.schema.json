@@ -1,0 +1,11 @@
+{
+  "source_url": "https://mp.weixin.qq.com/s/...",
+  "status": "success|failed|partial",
+  "backend": "wechat-article-to-markdown",
+  "created_at": "ISO-8601 timestamp",
+  "markdown_files": ["article.md"],
+  "image_count": 0,
+  "failure_class": null,
+  "notes": [],
+  "log_file": "conversion.log"
+}

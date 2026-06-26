@@ -1,0 +1,3 @@
+# Put one public WeChat article URL per line.
+# Example:
+# https://mp.weixin.qq.com/s/xxxxxxxx
